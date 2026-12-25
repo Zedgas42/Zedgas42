@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi everyone, I'm Zedgas42
 
-<!--
-**Zedgas42/Zedgas42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student · Contributing to open source
 
-Here are some ideas to get you started:
+**Things I build with:** TypeScript & Next.js, Julia, Python & PyTorch, Rust & WebAssembly, Elixir, C++, TypeScript & Node.js
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Who am I:** Computer engineering student · Go & PostgreSQL.
+
+**These days:** Building a side project that keeps growing; Exploring automation; Learning Elixir and Elixir.
+
+**Interests:** side projects, performance and distributed systems
+
+Thanks for stopping by!
